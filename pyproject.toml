@@ -1,0 +1,19 @@
+[project]
+name = "data-insight-platform"
+version = "1.0.0"
+description = "Generic Streamlit platform for data cleaning, EDA, visualization, preprocessing, and export. Works with any CSV or Excel dataset."
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit>=1.40,<2",
+    "pandas>=2.2,<3",
+    "numpy>=2.0,<3",
+    "plotly>=5.24,<7",
+    "openpyxl>=3.1,<4",
+    "xlrd>=2.0,<3",
+    "scikit-learn>=1.5,<2",
+    "reportlab>=4.2,<5",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
