@@ -15,4 +15,4 @@ The supplied PDF describes an **Automated Data Analysis & Visualization Platform
 - Advanced categorical filtering.
 - Modular source code and automated tests.
 
-A sample CSV dataset is bundled as the default example. The app remains generic and can analyze any CSV or Excel dataset without source-code changes.
+The application opens in an empty state and supports uploading any CSV or Excel dataset without source-code modifications. The course dataset (`StackOverflow_Developer_Survey_2026_Dataset.xlsx`) is included under `data/` for reference and testing.

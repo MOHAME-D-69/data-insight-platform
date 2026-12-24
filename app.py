@@ -72,7 +72,6 @@ def apply_uploaded_file() -> None:
         st.session_state.pop("preprocessed", None)
         st.session_state.uploaded_fingerprint = fingerprint
         st.session_state.filter_version = st.session_state.get("filter_version", 0) + 1
-        st.session_state.pop("preprocessed", None)
         st.session_state.last_chart = None
         st.success(f"Loaded {uploaded.name}.")
     except Exception as exc:
